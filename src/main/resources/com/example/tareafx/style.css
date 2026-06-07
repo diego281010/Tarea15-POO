@@ -1,0 +1,15 @@
+.root {
+    -fx-background-color: #f4f6f9;
+}
+
+.label {
+    -fx-font-size: 14px;
+}
+
+.list-view {
+    -fx-border-radius: 10px;
+}
+
+.button {
+    -fx-font-weight: bold;
+}
